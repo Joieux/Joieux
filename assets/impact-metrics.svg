@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 165" width="1200" height="165" role="img" aria-label="Verified Impact Metrics: 1,083+ Summit Registrations, 10+ Years Regulated Governance, 95% Compliance Accuracy, -30% Audit Discrepancies, 12 AI and GRC Frameworks">
+  <defs>
+    <pattern id="kpiGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#6BB5E8" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Dark Container -->
+  <rect x="0" y="0" width="1200" height="165" rx="14" fill="#0D1418" />
+  <rect x="0" y="0" width="1200" height="165" rx="14" fill="url(#kpiGrid)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="163.5" rx="13.5" fill="none" stroke="#243540" stroke-width="1.5" />
+
+  <!-- Card 1: 1,083+ -->
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="219" height="125" rx="10" fill="#141E24" stroke="#263945" stroke-width="1" />
+    <rect x="1" y="1" width="217" height="4" rx="2" fill="#6BB5E8" />
+    <text x="18" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#F4F7F9">1,083+</text>
+    <text x="18" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#95CCF2">2026 AI GRC Summit</text>
+    <text x="18" y="99" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" fill="#8BA0AD">500+ Attendees · Nov 21</text>
+  </g>
+
+  <!-- Card 2: 10+ Yrs -->
+  <g transform="translate(255, 20)">
+    <rect x="0" y="0" width="219" height="125" rx="10" fill="#141E24" stroke="#263945" stroke-width="1" />
+    <rect x="1" y="1" width="217" height="4" rx="2" fill="#42C6B0" />
+    <text x="18" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#F4F7F9">10+ Yrs</text>
+    <text x="18" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#7BE3D1">Regulated Governance</text>
+    <text x="18" y="99" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" fill="#8BA0AD">Federal Clinical Oversight</text>
+  </g>
+
+  <!-- Card 3: 95% -->
+  <g transform="translate(490, 20)">
+    <rect x="0" y="0" width="219" height="125" rx="10" fill="#141E24" stroke="#263945" stroke-width="1" />
+    <rect x="1" y="1" width="217" height="4" rx="2" fill="#E5A270" />
+    <text x="18" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#F4F7F9">95%</text>
+    <text x="18" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F4BE94">Compliance Accuracy</text>
+    <text x="18" y="99" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" fill="#8BA0AD">Multi-Site Sustained</text>
+  </g>
+
+  <!-- Card 4: -30% -->
+  <g transform="translate(725, 20)">
+    <rect x="0" y="0" width="219" height="125" rx="10" fill="#141E24" stroke="#263945" stroke-width="1" />
+    <rect x="1" y="1" width="217" height="4" rx="2" fill="#34D399" />
+    <text x="18" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#F4F7F9">-30%</text>
+    <text x="18" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#6EE7B7">Audit Discrepancies</text>
+    <text x="18" y="99" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" fill="#8BA0AD">-20% Post-Launch Issues</text>
+  </g>
+
+  <!-- Card 5: 12 -->
+  <g transform="translate(960, 20)">
+    <rect x="0" y="0" width="220" height="125" rx="10" fill="#141E24" stroke="#263945" stroke-width="1" />
+    <rect x="1" y="1" width="218" height="4" rx="2" fill="#38BDF8" />
+    <text x="18" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#F4F7F9">12</text>
+    <text x="18" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#7DD3FC">AI &amp; GRC Frameworks</text>
+    <text x="18" y="99" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" fill="#8BA0AD">Spanned in GRaiC</text>
+  </g>
+</svg>
