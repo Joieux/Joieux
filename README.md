@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg" />
-    <img src="./assets/hero-banner-light.svg" alt="Joyce Anita Johnson — AI Governance, Risk & Compliance Practitioner" width="100%" />
+    <img src="./assets/hero-banner-light.svg" alt="Joyce Anita Johnson | AI Governance, Risk &amp; Compliance Practitioner" width="100%" />
   </picture>
 </p>
 
@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  Turning AI regulations and risk standards into practical controls, meaningful human oversight, and audit-ready evidence — making AI systems <strong>governable, explainable, fair, accountable, monitored, and compliant</strong>.
+  Turning AI regulations and risk standards into practical controls, meaningful human oversight, and audit-ready evidence, making AI systems <strong>governable, explainable, fair, accountable, monitored, and compliant</strong>.
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-stack.svg" />
-    <img src="./assets/pipeline-stack-light.svg" alt="Operational Agentic AI Governance Pipeline: VerifyWise, GRaiC, Dify, Comet Opik, Control Compass — Use-Case Risk Intake, Multi-Framework Crosswalks, Human Oversight, and Audit-Ready Evidence" width="100%" />
+    <img src="./assets/pipeline-stack-light.svg" alt="Operational Agentic AI Governance Pipeline: VerifyWise, GRaiC, Dify, Comet Opik, Control Compass. Governance focus: Use-Case Risk Intake, Multi-Framework Crosswalks, Human Oversight, and Audit-Ready Evidence" width="100%" />
   </picture>
 </p>
 
