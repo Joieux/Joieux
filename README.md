@@ -15,7 +15,7 @@ I focus on practical AI governance and security engineering — identifying AI r
 </p>
 
 <p align="center">
-  <img src="./assets/pipeline-stack.svg" alt="Operational Agentic AI Governance Pipeline: VerifyWise, GRaiC, Dify, Comet Opik, Control Compass" width="100%" />
+  <img src="./assets/pipeline-stack.svg" alt="Operational Agentic AI Governance Pipeline: VerifyWise, GRaiC, Dify, Comet Opik, Control Compass — Use-Case Risk Intake, Multi-Framework Crosswalks, Human Oversight, and Audit-Ready Evidence" width="100%" />
 </p>
 
 ### Original Governance & AI Builds
@@ -25,7 +25,7 @@ I focus on practical AI governance and security engineering — identifying AI r
 | **[GRaiC — AI Governance Workbench](https://joieux.github.io/#work)** | Full-stack control crosswalk spanning **12 AI frameworks** + **1,617-entry MIT AI Risk Repository**, assessment exports (`MD`/`DOCX`/`CSV`), and citation-grounded SSE chat | Live demo on walkthrough |
 | **[Meridian Loan Underwriting Assessment](https://joieux.github.io/#work)** | End-to-end VerifyWise high-risk AI review (EU AI Act Annex III & FRIA, ISO/IEC 42001, NIST AI RMF) of a 94%-automated credit engine — 14 artifacts, 7 release gates | Executive case study |
 | **[Cloud AI GRC Playbook](https://joieux.github.io/#work)** | **5 frameworks / 40+ controls** translating AWS GovCloud & FedRAMP rigor into SOC 2, ISO 27001 & ISO/IEC 42001 for an AI Document Triage capstone | Architecture case study |
-| **[Control Compass](https://joieux.github.io/#work)** | FastAPI, SQLite & Qdrant compliance API generating freshness-checked evidence packs with strict zero-hallucination citation enforcement | Engineering case study |
+| **[Control Compass](https://joieux.github.io/#work)** | Evidence-grounded compliance automation workflow generating freshness-checked evidence packs with strict zero-hallucination citation guardrails | Assurance case study |
 
 <details>
 <summary><strong>Deep Dive: Meridian Automated Loan Underwriting Assessment (94% Automated Credit Engine)</strong></summary>
