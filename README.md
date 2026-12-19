@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Joyce Anita Johnson — AI Governance, Risk & Compliance Practitioner" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg" />
+    <img src="./assets/hero-banner-light.svg" alt="Joyce Anita Johnson — AI Governance, Risk & Compliance Practitioner" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -13,13 +16,27 @@
 </p>
 
 <p align="center">
-  <img src="./assets/pipeline-stack.svg" alt="Operational Agentic AI Governance Pipeline: VerifyWise, GRaiC, Dify, Comet Opik, Control Compass — Use-Case Risk Intake, Multi-Framework Crosswalks, Human Oversight, and Audit-Ready Evidence" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-stack.svg" />
+    <img src="./assets/pipeline-stack-light.svg" alt="Operational Agentic AI Governance Pipeline: VerifyWise, GRaiC, Dify, Comet Opik, Control Compass — Use-Case Risk Intake, Multi-Framework Crosswalks, Human Oversight, and Audit-Ready Evidence" width="100%" />
+  </picture>
 </p>
 
 ### At a Glance
 
-| | |
-| :--- | :--- |
-| **Certifications** | `GIAC GSEC` · `GIAC GCLD` · `IAPP AIGP (In Progress)` · `CSA TAISE` · `CompTIA Security+` · `ISC2` |
-| **Governance Tooling** | **VerifyWise** · **Comet Opik** · **Dify** |
-| **Cyber Community** | **DEF CON** *(Goon & Volunteer)* · **Black Hat** *(Speaker Liaison)* |
+<table>
+  <tbody>
+    <tr>
+      <td><strong>Certifications</strong></td>
+      <td><code>GIAC GSEC</code> · <code>GIAC GCLD</code> · <code>IAPP AIGP (In Progress)</code> · <code>CSA TAISE</code> · <code>CompTIA Security+</code> · <code>ISC2</code></td>
+    </tr>
+    <tr>
+      <td><strong>Governance Tooling</strong></td>
+      <td><strong>VerifyWise</strong> · <strong>Comet Opik</strong> · <strong>Dify</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Cyber Community</strong></td>
+      <td><strong>DEF CON</strong> <em>(Goon &amp; Volunteer)</em> · <strong>Black Hat</strong> <em>(Speaker Liaison)</em></td>
+    </tr>
+  </tbody>
+</table>
