@@ -47,8 +47,8 @@ My work focuses on the operational core of trustworthy AI: **identifying AI risk
 - **ISC2 Credential** *(ISC2)*
 
 ### Education
-- **University of Maryland Global Campus** — B.S., Cybersecurity Management and Policy (2016–2020)
-- **SANS Technology Institute** — Maryland Workforce Academy (2024)
+- **University of Maryland Global Campus** — B.S., Cybersecurity Management and Policy
+- **SANS Technology Institute** — Maryland Workforce Academy
 
 ### Cybersecurity Community Volunteering
 - **DEF CON** — Goon & Community Volunteer
