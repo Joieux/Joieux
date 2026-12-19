@@ -28,7 +28,7 @@
   <tbody>
     <tr>
       <td><strong>Certifications</strong></td>
-      <td><code>GIAC GSEC</code> · <code>GIAC GCLD</code> · <code>IAPP AIGP (In Progress)</code> · <code>CSA TAISE</code> · <code>CompTIA Security+</code> · <code>ISC2</code></td>
+      <td><code>IAPP AIGP (In Progress)</code> · <code>CSA TAISE</code> · <code>GIAC GSEC</code> · <code>GIAC GCLD</code> · <code>CompTIA Security+</code> · <code>ISC2</code></td>
     </tr>
     <tr>
       <td><strong>Governance Tooling</strong></td>
