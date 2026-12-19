@@ -11,7 +11,7 @@
 I focus on practical AI governance and security engineering — identifying AI risks, documenting AI use cases, assessing controls, reviewing vendor AI systems, supporting meaningful human oversight, and preparing governance evidence for leadership review. My goal is making AI and regulated systems **governable, explainable, fair, accountable, monitored, and compliant**.
 
 <p align="center">
-  <img src="./assets/impact-metrics.svg" alt="Verified Impact Metrics: 1,083+ AI GRC Summit, 10+ Years Federal Governance, 95% Compliance Accuracy, -30% Audit Discrepancies, 12 AI Frameworks" width="100%" />
+  <img src="./assets/impact-metrics.svg" alt="Verified Impact Metrics: 1,083+ AI GRC Summit, 10+ Years Federal Governance, 95% Compliance Accuracy, 30% Fewer Discrepancies, 12 AI Frameworks" width="100%" />
 </p>
 
 <p align="center">
