@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Welcome to my GitHub — where I turn AI regulations and risk standards into practical controls, oversight workflows, and audit-ready evidence. Explore <a href="https://joieux.github.io/"><strong>joieux.github.io</strong></a> for my full interactive case studies, cross-framework matrix, and career history.
+  Turning AI regulations and risk standards into practical controls, meaningful human oversight, and audit-ready evidence — making AI systems <strong>governable, explainable, fair, accountable, monitored, and compliant</strong>.
 </p>
 
 <p align="center">
@@ -23,9 +23,3 @@
 | **Certifications** | `GIAC GSEC` · `GIAC GCLD` · `IAPP AIGP (In Progress)` · `CSA TAISE` · `CompTIA Security+` · `ISC2` |
 | **Governance Tooling** | **VerifyWise** · **Comet Opik** · **Dify** |
 | **Cyber Community** | **DEF CON** *(Goon & Volunteer)* · **Black Hat** *(Speaker Liaison)* |
-
-<p align="center">
-  <br />
-  <strong><a href="https://joieux.github.io/">Explore Full Interactive Case Studies, Frameworks &amp; Career History at joieux.github.io →</a></strong><br />
-  <sub>Featuring GRaiC Workbench · Meridian Automated Loan Underwriting · Cloud AI GRC Playbook · Control Compass</sub>
-</p>
