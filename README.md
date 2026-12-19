@@ -1,112 +1,138 @@
-# Joyce Anita Johnson
+<p align="center">
+  <img src="./assets/hero-banner.svg" alt="Joyce Anita Johnson — AI Governance, Risk & Compliance Practitioner" width="100%" />
+</p>
 
-**AI Governance, Risk & Compliance Practitioner** · Washington DC–Baltimore Area
+<p align="center">
+  <a href="https://joieux.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-joieux.github.io-0E3A5D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio Website" />
+  </a>
+  <a href="https://www.linkedin.com/in/joyce-a-johnson">
+    <img src="https://img.shields.io/badge/LinkedIn-Joyce_Anita_Johnson-155142?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+  </a>
+  <a href="mailto:joyce@joyceanitajohnson.com">
+    <img src="https://img.shields.io/badge/Email-joyce%40joyceanitajohnson.com-9A4E1C?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email Joyce" />
+  </a>
+</p>
 
-> **"I help teams running AI agents prove they're governed."**
-
-**AI & Agentic Governance and GRC | NIST AI RMF, ISO/IEC 42001, EU AI Act, AIUC-1, OWASP, MITRE ATLAS & CSA AICM**
-
-`GIAC GSEC` · `GIAC GCLD` · `IAPP AIGP (In Progress)` · `TAISE` · `CompTIA Security+` · `ISC2`
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-joieux.github.io-0E3A5D?style=flat-square)](https://joieux.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-joyce--a--johnson-0E3A5D?style=flat-square)](https://www.linkedin.com/in/joyce-a-johnson)
-
----
-
-## About Me
-
-I bridge **hands-on cybersecurity engineering** and **practical AI governance**—helping engineering, security, and compliance teams move from regulatory ambiguity to audit-ready proof.
-
-My work focuses on the operational core of trustworthy AI: **identifying AI risks, documenting AI use cases, assessing controls, reviewing vendor AI systems, supporting meaningful human oversight, and preparing governance evidence for leadership review.** My goal is straightforward: making AI systems **governable, explainable, fair, accountable, monitored, and compliant**.
-
-- **Direct & Recruiting Contact:** [joyce@joyceanitajohnson.com](mailto:joyce@joyceanitajohnson.com)
-- **Portfolio & Case Studies:** [joieux.github.io](https://joieux.github.io/)
+> [!IMPORTANT]
+> **About Me** — I focus on practical AI governance and security engineering: identifying AI risks, documenting AI use cases, assessing controls, reviewing vendor AI systems, supporting meaningful human oversight, and preparing governance evidence for leadership review. My objective is always the same — making AI and regulated systems **governable, explainable, fair, accountable, monitored, and compliant**.
 
 ---
 
-## Impact & Leadership Highlights
-
-| Metric | Verified Outcome |
-| :--- | :--- |
-| **1,083+ Registrations · 500+ Attendees** | Led planning, speaker recruitment, and delivery of the **2026 AI GRC Summit** (Nov 21, 2026) as Head of Learning Experience & Operations at Cyber Pros AI |
-| **95% Compliance Accuracy** | Sustained multi-site data-quality compliance across nearly 10 years of **Federal Clinical Research Programs** |
-| **30% Fewer Audit Discrepancies** | Cut audit discrepancies by 30% and post-launch compliance issues by 20% through proactive validation controls |
-| **10+ Years Regulated Governance** | Multi-site federal clinical research compliance, data integrity, and risk oversight |
-| **12 AI & GRC Frameworks Spanned** | Structured inside **GRaiC — AI Governance Workbench** alongside the 1,617-entry MIT AI Risk Repository |
+<p align="center">
+  <img src="./assets/impact-metrics.svg" alt="Verified Impact Metrics: 1,083+ 2026 AI GRC Summit Registrations, 10+ Years Regulated Governance, 95% Compliance Accuracy, -30% Audit Discrepancies, 12 AI & GRC Frameworks" width="100%" />
+</p>
 
 ---
 
-## Certifications & Education
+## Operational Agentic AI Governance Pipeline
+
+How I bridge regulatory standards with production LLM and agentic workflows — turning policy obligations into verifiable controls, live observability, and citation-grounded audit packs:
+
+```mermaid
+flowchart LR
+    VW["VerifyWise\nUse-Case Intake & AIMS"]:::navy --> GR["GRaiC Workbench\n12 Frameworks & Risk Corpus"]:::viridian
+    GR --> DF["Dify\nAgentic Workflows & HITL Gates"]:::ochre
+    DF --> OP["Comet Opik\nTracing, Evals & Guardrails"]:::viridian
+    OP --> CC["Control Compass\nCitation-Grounded Evidence"]:::navy
+
+    classDef navy fill:#0E3A5D,stroke:#6BB5E8,stroke-width:2px,color:#F4F7F9
+    classDef viridian fill:#155142,stroke:#42C6B0,stroke-width:2px,color:#F4F7F9
+    classDef ochre fill:#7E3D13,stroke:#E5A270,stroke-width:2px,color:#F4F7F9
+```
+
+---
+
+## Certifications, Tooling, Education & Community
 
 ### SANS / GIAC & Industry Certifications
-- **GIAC GSEC** — GIAC Security Essentials Certification *(SANS / GIAC)*
-- **GIAC GCLD** — GIAC Cloud Security Essentials *(SANS / GIAC)*
-- **IAPP AIGP** — AI Governance Professional *(IAPP · In Progress)*
-- **TAISE** — Trusted AI Safety Expert *(Cloud Security Alliance)*
-- **CompTIA Security+** *(CompTIA)*
-- **ISC2 Credential** *(ISC2)*
+<p>
+  <img src="https://img.shields.io/badge/GIAC_GSEC-SANS_%2F_GIAC-0E3A5D?style=for-the-badge&logo=shield&logoColor=white" alt="GIAC GSEC" />
+  <img src="https://img.shields.io/badge/GIAC_GCLD-SANS_%2F_GIAC-0E3A5D?style=for-the-badge&logo=icloud&logoColor=white" alt="GIAC GCLD" />
+  <img src="https://img.shields.io/badge/IAPP_AIGP-In_Progress-9A4E1C?style=for-the-badge&logo=bookstack&logoColor=white" alt="IAPP AIGP In Progress" />
+  <img src="https://img.shields.io/badge/CSA_TAISE-Trusted_AI_Safety_Expert-155142?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="CSA TAISE" />
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B-263945?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Security+" />
+  <img src="https://img.shields.io/badge/ISC2-Certified_Member-263945?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISC2" />
+</p>
 
-### Education
-- **University of Maryland Global Campus** — B.S., Cybersecurity Management and Policy
-- **SANS Technology Institute** — Maryland Workforce Academy
+### AI Governance & Agentic Tooling
+<p>
+  <img src="https://img.shields.io/badge/VerifyWise-AI_Governance_%26_AIMS-0E3A5D?style=for-the-badge" alt="VerifyWise" />
+  <img src="https://img.shields.io/badge/Comet_Opik-LLM_%26_Agent_Observability-155142?style=for-the-badge" alt="Comet Opik" />
+  <img src="https://img.shields.io/badge/Dify-Agentic_Orchestration-9A4E1C?style=for-the-badge" alt="Dify" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Qdrant-Vector_DB-DC244C?style=for-the-badge" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/AWS_GovCloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS GovCloud" />
+</p>
 
-### Cybersecurity Community Volunteering
-- **DEF CON** — Goon & Community Volunteer
-- **Black Hat** — Speaker Liaison
+### Education & Cybersecurity Community Volunteering
+<p>
+  <img src="https://img.shields.io/badge/UMGC-B.S._Cybersecurity_Management_%26_Policy-0E3A5D?style=for-the-badge&logo=academia&logoColor=white" alt="UMGC B.S. Cybersecurity Management and Policy" />
+  <img src="https://img.shields.io/badge/SANS_Technology_Institute-Maryland_Workforce_Academy-155142?style=for-the-badge&logo=shield&logoColor=white" alt="SANS Technology Institute Maryland Workforce Academy" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/DEF_CON-Goon_%26_Community_Volunteer-9A4E1C?style=for-the-badge&logo=hackthebox&logoColor=white" alt="DEF CON Goon and Community Volunteer" />
+  <img src="https://img.shields.io/badge/Black_Hat-Speaker_Liaison-1F2937?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Black Hat Speaker Liaison" />
+</p>
+
+---
+
+## Original Governance & AI Portfolio
+
+<p align="center">
+  <img src="./assets/governance-chart.svg" alt="Governance and Engineering Coverage Chart across GRaiC, Meridian Loan Underwriting, Cloud AI GRC Playbook, and Control Compass" width="100%" />
+</p>
+
+<details open>
+<summary><strong>01 · GRaiC — AI Governance Workbench</strong> &nbsp;|&nbsp; <code>Live Demo on Walkthrough</code> &nbsp;|&nbsp; 12 Frameworks · 1,617 MIT AI Risk Entries</summary>
+<br />
+
+- **Scope:** Full-stack control-crosswalk and AI-governance assessment platform spanning **12 AI governance & security frameworks** (AIUC-1, NIST AI RMF, ISO/IEC 42001, EU AI Act, MITRE ATLAS, OWASP LLM / Agentic / AIVSS, CSA AICM, Cisco AI Security, IBM AI Risk Atlas, NYC LL144) alongside the **1,617-entry MIT AI Risk Repository**.
+- **Capabilities:** Focused framework browser, crosswalk matrix, end-to-end assessment lifecycle with **Markdown / DOCX / CSV** exports, workspace-scoped RBAC, and citation-grounded SSE governance chat.
+- **Stack:** React + Vite, Express + TypeScript, PostgreSQL / PGlite, Qdrant vector DB, Redis, Docker Compose. *(Private repo — live demo available on walkthrough via [joyce@joyceanitajohnson.com](mailto:joyce@joyceanitajohnson.com).)*
+</details>
+
+<details open>
+<summary><strong>02 · Meridian Financial Services — Automated Loan Underwriting Assessment</strong> &nbsp;|&nbsp; <code>Executive Case Study</code> &nbsp;|&nbsp; 94% Automated Credit Engine</summary>
+<br />
+
+- **Central Governance Question:** Should a fictional small-business lender approve unrestricted production deployment of a **94%-automated third-party credit decisioning engine** (leaving only 6% of applications for human underwriters)?
+- **Deliverables (14 Artifacts in VerifyWise):** EU AI Act Annex III High-Risk classification, Fundamental Rights Impact Assessment (FRIA), CE Marking roadmap, ISO/IEC 42001 clauses & Annex A controls (incl. A.11 third-party risk), NIST AI RMF lifecycle assessment, 6-entry AI Risk Register (IBM AI Risk DB + MIT AI Risk Repository), pre-production disparate approval-rate incident report, vendor review, 3 enterprise AI policies, and a 12-stakeholder training plan.
+- **Executive Decision:** Recommended **Conditional Approval Only** pending **7 mandatory remediation gates** (fairness/disparate-impact testing, validated denial reason codes, human override & appeal workflows, vendor model card review, monitoring thresholds, and stakeholder training).
+</details>
+
+<details>
+<summary><strong>03 · Cloud AI GRC Playbook — Governed AI in AWS GovCloud</strong> &nbsp;|&nbsp; <code>Architecture Case Study</code> &nbsp;|&nbsp; 5 Frameworks · 40+ Controls</summary>
+<br />
+
+- **Scope:** Translates federal **AWS GovCloud & FedRAMP** control discipline into commercial **SOC 2, ISO 27001, and ISO/IEC 42001** governance across 40+ operational controls.
+- **Featured Capstone:** End-to-end governed *AI Document Triage System in AWS GovCloud* covering intake/inventory, risk classification, model release gates, drift monitoring, incident response, and audit-ready control narratives.
+</details>
+
+<details>
+<summary><strong>04 · Control Compass — Citation-Grounded AI GRC API</strong> &nbsp;|&nbsp; <code>Engineering Case Study</code> &nbsp;|&nbsp; FastAPI · Qdrant · SQLite</summary>
+<br />
+
+- **Scope:** Evidence-grounded compliance automation API using **FastAPI, SQLite, Qdrant, and local `sentence-transformers` embeddings** for filtered semantic search (`/search`), requirement-to-control draft mapping (`/mapping/draft`), and freshness-checked evidence packs (`/controls/{id}/evidence-pack`).
+- **Zero-Hallucination Guardrail:** Refuses to assert control coverage without exact citations to retrieved policy/control text chunks — explicitly returning `"insufficient support"` and recommending exact evidence to collect when gaps exist.
+</details>
 
 ---
 
 ## 8 Core Areas of Focus
 
-| Area | Practical Focus |
-| :--- | :--- |
-| **AI Governance** | Policies, use-case inventories, deployment gates, and executive accountability structures |
-| **AI Risk Management** | Structured lifecycle risk identification, scoring, mitigation tracking, and risk registers |
-| **NIST AI RMF** | Operationalizing GOVERN, MAP, MEASURE, and MANAGE controls across engineering workflows |
-| **ISO/IEC 42001** | Implementing AI Management System (AIMS) clauses and Annex A third-party controls |
-| **EU AI Act** | Annex III High-Risk classification, Fundamental Rights Impact Assessments (FRIA), and conformity readiness |
-| **Vendor AI Risk** | Third-party AI system due diligence, model card reviews, and contractual oversight |
-| **Human Oversight** | Meaningful human-in-the-loop review, override authority, and affected-person appeal workflows |
-| **AI Assurance** | Citation-grounded evidence packs, objective auditor test procedures, and continuous monitoring |
+| Area | Practical Focus | Area | Practical Focus |
+| :--- | :--- | :--- | :--- |
+| **AI Governance** | Policies, decision ownership, lifecycle docs & executive review evidence | **EU AI Act** | Annex III high-risk classification, FRIA, transparency & conformity readiness |
+| **AI Risk Management** | Risk identification, severity scoring, mitigation tracking & release gates | **Vendor AI Risk** | Third-party AI due diligence, model card reviews & governance guardrails |
+| **NIST AI RMF** | Operationalizing GOVERN, MAP, MEASURE & MANAGE across live systems | **Human Oversight** | Meaningful HITL intervention, override authority, escalation & appeal paths |
+| **ISO/IEC 42001** | AI Management System (AIMS) clauses, Annex A & continuous improvement | **AI Assurance** | Citation-grounded evidence packs, objective test procedures & monitoring |
 
 ---
 
-## AI Governance & Agentic Tooling
-
-| Platform | Category | Practical Application |
-| :--- | :--- | :--- |
-| **VerifyWise** | AI Governance & AIMS Platform | AI use-case inventory, risk registers, EU AI Act / ISO 42001 / NIST AI RMF assessments, and audit-ready evidence management |
-| **Comet Opik** | LLM & Agentic Observability | End-to-end trace logging, evaluation pipelines, guardrail validation, and continuous monitoring for LLM and agentic workflows |
-| **Dify** | Agentic Workflow Orchestration | Designing, testing, and governing multi-step LLM and agent pipelines with structured tool boundaries and human-in-the-loop checkpoints |
-
----
-
-## Featured AI Governance Case Study
-
-### Automated Loan Underwriting System — Meridian Financial Services
-
-As **AI Governance Lead**, I conducted an end-to-end high-risk AI governance assessment of **CrediSure Credit Decision Engine v2.3**—a third-party small-business credit underwriting system automating **94%** of lending decisions (auto-approve / auto-deny) with only **6%** routed to manual underwriter review.
-
-- **Frameworks Applied:** EU AI Act (Annex III High-Risk credit access, FRIA, CE Marking conformity, logging, AI literacy, affected-person explanations), NIST AI RMF (`GOVERN 3.3.2`, `MAP 1.1.1`, `MEASURE 2.2.1`, `MANAGE 1.1.2`), and ISO/IEC 42001 (Clauses `4.3`, `5.3`, `6.1.2`, `6.1.3`, `9.3` + Annex A `A.5.2`, `A.8`, `A.11`) executed in VerifyWise.
-- **Key Deliverables (14 Artifacts):** 6-entry AI Risk Register (sourced from IBM AI Risk Database, MIT AI Risk Repository, and custom analysis—flagging *Lack of Meaningful Human Oversight* as Catastrophic / Almost Certain), pre-production disparate approval-rate incident report, CrediSure AI vendor governance review, 3 core AI policies, a 2-hour training plan for 12 stakeholders, and 5 audit-ready evidence documents.
-- **Executive Outcome:** Recommended **Conditional Approval Only—Do Not Approve Unrestricted Production** until 7 remediation gates are closed (fairness/disparate-impact testing, validated denial reason codes, human override & applicant appeal workflows, vendor model card review, monitoring thresholds, and 12-stakeholder training).
-- **Read Full Case Study:** [joieux.github.io/#work](https://joieux.github.io/#work)
-
----
-
-## Governance & AI Portfolio Builds
-
-| Project | Domain & Technical Scope | Access |
-| :--- | :--- | :--- |
-| **GRaiC — AI Governance Workbench** | Full-stack control-crosswalk and assessment platform spanning **12 AI governance frameworks** + **1,617-entry MIT AI Risk Repository**, with DOCX/MD/CSV exports and citation-grounded SSE chat (React, Vite, TypeScript, Express, PostgreSQL, Qdrant, Redis). | [Case Study](https://joieux.github.io/#work) *(Live demo available on walkthrough)* |
-| **Meridian Automated Loan Underwriting Assessment** | End-to-end VerifyWise high-risk credit AI governance assessment (EU AI Act Annex III/FRIA, NIST AI RMF, ISO/IEC 42001), 14 governance deliverables, and 7 production remediation gates. | [Case Study](https://joieux.github.io/#work) *(Private repo)* |
-| **Cloud AI GRC Playbook — AWS GovCloud** | Practical **5-framework, 40+ control** Cloud AI GRC program bridging AWS GovCloud / FedRAMP discipline with SOC 2, ISO/IEC 27001, and ISO/IEC 42001 via an *AI Document Triage System* capstone with model release gates and drift monitoring. | [Case Study](https://joieux.github.io/#work) *(Private repo)* |
-| **Control Compass — Citation-Grounded AI GRC API** | Evidence-grounded compliance automation API (FastAPI, Qdrant, SQLite, local `sentence-transformers`) enforcing strict zero-hallucination citation guardrails (`"insufficient support"` on gaps) and freshness-checked evidence packs. | [Case Study](https://joieux.github.io/#work) *(Private repo)* |
-
----
-
-## Connect
-
-- **Direct & Recruiting Contact:** [joyce@joyceanitajohnson.com](mailto:joyce@joyceanitajohnson.com)
-- **Portfolio:** [https://joieux.github.io/](https://joieux.github.io/)
-- **LinkedIn:** [linkedin.com/in/joyce-a-johnson](https://www.linkedin.com/in/joyce-a-johnson)
+<p align="center">
+  <strong>Explore the full interactive portfolio at <a href="https://joieux.github.io/">joieux.github.io</a></strong> · Direct contact: <a href="mailto:joyce@joyceanitajohnson.com">joyce@joyceanitajohnson.com</a>
+</p>
