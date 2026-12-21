@@ -40,3 +40,9 @@
     </tr>
   </tbody>
 </table>
+
+### A little arcade break
+
+<a href="https://joieux.github.io/commit-cascade/"><img src="./assets/commit-cascade.svg" alt="Play Commit Cascade: Bastet’s Chase, a cat arcade based on my GitHub contributions" width="100%" /></a>
+
+[**Play Commit Cascade →**](https://joieux.github.io/commit-cascade/) · No login required.
