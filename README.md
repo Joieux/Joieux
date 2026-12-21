@@ -41,8 +41,4 @@
   </tbody>
 </table>
 
-### A little arcade break
-
-<a href="https://joieux.github.io/commit-cascade/"><img src="./assets/commit-cascade.svg" alt="Play Commit Cascade: Bastet: The Emerald Run, a real-time cat arcade based on my GitHub contributions" width="100%" /></a>
-
-[**Play Commit Cascade →**](https://joieux.github.io/commit-cascade/) · No login required.
+<p align="center"><a href="https://joieux.github.io/commit-cascade/" title="The Eye of Bastet"><img src="./assets/bastet-secret.svg" alt="The Eye of Bastet — a secret passage" width="46" height="32" /></a></p>
