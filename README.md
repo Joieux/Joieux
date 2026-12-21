@@ -41,4 +41,4 @@
   </tbody>
 </table>
 
-<p align="center"><a href="https://joieux.github.io/commit-cascade/" title="The Eye of Bastet"><img src="./assets/bastet-secret.svg" alt="The Eye of Bastet — a secret passage" width="46" height="32" /></a></p>
+<p align="center"><a href="https://joieux.github.io/commit-cascade/?v=chrono-1" title="The Eye of Bastet"><img src="./assets/bastet-glimpse.svg" alt="The Eye of Bastet — a secret passage" width="46" height="32" /></a></p>
