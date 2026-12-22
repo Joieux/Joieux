@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 156" width="850" height="156" role="img" aria-label="ai-grc-remediation-engine: Offline evidence-to-remediation workflow with deduplication and closure previews">
+  <defs>
+    <pattern id="grid_03_l" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E4EAEF" stroke-opacity="1" stroke-width="1" />
+    </pattern>
+    <clipPath id="clip_03_l">
+      <rect x="0" y="0" width="850" height="156" rx="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_03_l)">
+    <rect x="0" y="0" width="850" height="156" fill="#F6F7F4" />
+    <rect x="0" y="0" width="850" height="156" fill="url(#grid_03_l)" />
+    <rect x="0" y="0" width="4.5" height="156" fill="#9A4E1C" />
+
+    <!-- Left Content Column -->
+    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#9A4E1C">03</text>
+    <rect x="52" y="20" width="171" height="20" rx="10" fill="#F7E9DF" stroke="#9A4E1C" stroke-opacity="0.45" stroke-width="1" />
+    <text x="137.6" y="33.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#9A4E1C">CI VERIFIED · DRY-RUN</text>
+
+    <text x="26" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.2" fill="#101E26">ai-grc-remediation-engine</text>
+    <text x="26" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3A4C55">Offline evidence-to-remediation reconciliation with deduplicated closure.</text>
+
+    <line x1="26" y1="114" x2="498" y2="114" stroke="#D5DDD8" stroke-width="1" />
+    <text x="26" y="135" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" fill="#51636C">Python stdlib · Asset+Control Key · Audit Review Queue</text>
+
+    <!-- Right Visual Diagram Panel -->
+    <rect x="522" y="16" width="310" height="124" rx="9" fill="#FFFFFF" stroke="#D5DDD8" stroke-width="1" />
+    
+    <text x="538" y="30" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="600" letter-spacing="0.8" fill="#51636C">DEDUPLICATED REVIEW QUEUE · DRY-RUN</text>
+    <rect x="538" y="42" width="134" height="38" rx="6" fill="#F7E9DF" stroke="#9A4E1C" stroke-opacity="0.35" stroke-width="1" /><text x="550" y="58" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" font-weight="700" fill="#9A4E1C">CREATE</text><text x="550" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#3A4C55">New finding</text><rect x="682" y="42" width="134" height="38" rx="6" fill="#E3EEF7" stroke="#0E3A5D" stroke-opacity="0.35" stroke-width="1" /><text x="694" y="58" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" font-weight="700" fill="#0E3A5D">UPDATE</text><text x="694" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#3A4C55">Material change</text><rect x="538" y="90" width="134" height="38" rx="6" fill="#ECEFE9" stroke="#3A4C55" stroke-opacity="0.35" stroke-width="1" /><text x="550" y="106" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" font-weight="700" fill="#3A4C55">HOLD</text><text x="550" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#3A4C55">Missing report</text><rect x="682" y="90" width="134" height="38" rx="6" fill="#E2F0EB" stroke="#155142" stroke-opacity="0.35" stroke-width="1" /><text x="694" y="106" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" font-weight="700" fill="#155142">CLOSE</text><text x="694" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#3A4C55">Fresh pass proof</text>
+    
+
+    <!-- Outer Border -->
+    <rect x="0.5" y="0.5" width="849" height="155" rx="11.5" fill="none" stroke="#D5DDD8" stroke-width="1.2" />
+  </g>
+</svg>

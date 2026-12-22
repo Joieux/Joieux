@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 156" width="850" height="156" role="img" aria-label="ai-risk-registry: AI governance risk registry, dynamic scoring dashboard and linked RACI matrix">
+  <defs>
+    <pattern id="grid_04_l" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E4EAEF" stroke-opacity="1" stroke-width="1" />
+    </pattern>
+    <clipPath id="clip_04_l">
+      <rect x="0" y="0" width="850" height="156" rx="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_04_l)">
+    <rect x="0" y="0" width="850" height="156" fill="#F6F7F4" />
+    <rect x="0" y="0" width="850" height="156" fill="url(#grid_04_l)" />
+    <rect x="0" y="0" width="4.5" height="156" fill="#0E3A5D" />
+
+    <!-- Left Content Column -->
+    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#0E3A5D">04</text>
+    <rect x="52" y="20" width="150" height="20" rx="10" fill="#E3EEF7" stroke="#0E3A5D" stroke-opacity="0.45" stroke-width="1" />
+    <text x="126.8" y="33.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#0E3A5D">EXCEL + PDF · RACI</text>
+
+    <text x="26" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.2" fill="#101E26">ai-risk-registry</text>
+    <text x="26" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3A4C55">Lightweight AI risk system of record with 12-role linked RACI matrix.</text>
+
+    <line x1="26" y1="114" x2="498" y2="114" stroke="#D5DDD8" stroke-width="1" />
+    <text x="26" y="135" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" fill="#51636C">250-Row Register · Treatment Log · NIST AI 600-1</text>
+
+    <!-- Right Visual Diagram Panel -->
+    <rect x="522" y="16" width="310" height="124" rx="9" fill="#FFFFFF" stroke="#D5DDD8" stroke-width="1" />
+    
+    <text x="538" y="30" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="600" letter-spacing="0.8" fill="#51636C">PORTFOLIO REGISTRY SNAPSHOT</text>
+    <rect x="538" y="42" width="134" height="44" rx="6" fill="#E3EEF7" />
+    <text x="550" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0E3A5D">12</text>
+    <text x="578" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#3A4C55">Active Risks</text>
+    <text x="550" y="79" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" fill="#51636C">250-row template</text>
+
+    <rect x="682" y="42" width="134" height="44" rx="6" fill="#F7E9DF" />
+    <text x="694" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#9A4E1C">13.9</text>
+    <text x="738" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#3A4C55">/ 25 Avg</text>
+    <text x="694" y="79" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" fill="#51636C">4 Crit · 6 High · 2 Mod</text>
+
+    <text x="538" y="102" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="600" fill="#51636C">RACI LINKED:</text>
+    <rect x="614" y="92" width="46" height="17" rx="4" fill="#E2F0EB" />
+    <text x="637" y="103.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="700" fill="#155142">R</text>
+    <rect x="666" y="92" width="46" height="17" rx="4" fill="#F7E9DF" />
+    <text x="689" y="103.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="700" fill="#9A4E1C">A</text>
+    <rect x="718" y="92" width="46" height="17" rx="4" fill="#E3EEF7" />
+    <text x="741" y="103.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="700" fill="#0E3A5D">C</text>
+    <rect x="770" y="92" width="46" height="17" rx="4" fill="#ECEFE9" />
+    <text x="793" y="103.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="700" fill="#3A4C55">I</text>
+    <text x="538" y="124" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" fill="#51636C">Excel Workbook · 1-Page PDF · 12 Roles</text>
+    
+
+    <!-- Outer Border -->
+    <rect x="0.5" y="0.5" width="849" height="155" rx="11.5" fill="none" stroke="#D5DDD8" stroke-width="1.2" />
+  </g>
+</svg>

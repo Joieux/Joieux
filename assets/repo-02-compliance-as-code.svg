@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 156" width="850" height="156" role="img" aria-label="ai-compliance-as-code: Python control monitoring, synthetic cloud drift and audit evidence">
+  <defs>
+    <pattern id="grid_02_d" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#6BB5E8" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+    <clipPath id="clip_02_d">
+      <rect x="0" y="0" width="850" height="156" rx="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_02_d)">
+    <rect x="0" y="0" width="850" height="156" fill="#0D1418" />
+    <rect x="0" y="0" width="850" height="156" fill="url(#grid_02_d)" />
+    <rect x="0" y="0" width="4.5" height="156" fill="#53CDB3" />
+
+    <!-- Left Content Column -->
+    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#53CDB3">02</text>
+    <rect x="52" y="20" width="164" height="20" rx="10" fill="rgba(66,198,176,0.15)" stroke="#53CDB3" stroke-opacity="0.45" stroke-width="1" />
+    <text x="134.0" y="33.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#53CDB3">CI VERIFIED · PYTHON</text>
+
+    <text x="26" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.2" fill="#F1F4F6">ai-compliance-as-code</text>
+    <text x="26" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B4C3CC">Continuous control monitoring for drift, stale evidence &amp; cloud baselines.</text>
+
+    <line x1="26" y1="114" x2="498" y2="114" stroke="#243540" stroke-width="1" />
+    <text x="26" y="135" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" fill="#8BA0AD">Python 3.11+ · Control Narratives · Exit Codes 0/1/2/3</text>
+
+    <!-- Right Visual Diagram Panel -->
+    <rect x="522" y="16" width="310" height="124" rx="9" fill="#141E24" stroke="#243540" stroke-width="1" />
+    
+    <text x="536" y="30" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="600" letter-spacing="0.8" fill="#8BA0AD">DETECTIVE CONTROL CHECKS · EXIT 0/1/2/3</text>
+    <rect x="536" y="42" width="282" height="19" rx="4" fill="#10191F" /><circle cx="548" cy="51.5" r="3.2" fill="#7BE3D1" /><text x="559" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#F1F4F6">Claims AI</text><rect x="752" y="44" width="60" height="15" rx="7.5" fill="rgba(66,198,176,0.15)" /><text x="782" y="54.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="700" fill="#7BE3D1">PASS</text><rect x="536" y="66" width="282" height="19" rx="4" fill="#10191F" /><circle cx="548" cy="75.5" r="3.2" fill="#F4BE94" /><text x="559" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#F1F4F6">Claims Model</text><rect x="752" y="68" width="60" height="15" rx="7.5" fill="rgba(229,162,112,0.16)" /><text x="782" y="78.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="700" fill="#F4BE94">DRIFT</text><rect x="536" y="90" width="282" height="19" rx="4" fill="#10191F" /><circle cx="548" cy="99.5" r="3.2" fill="#6BB5E8" /><text x="559" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#F1F4F6">Service AI</text><rect x="752" y="92" width="60" height="15" rx="7.5" fill="rgba(107,181,232,0.16)" /><text x="782" y="102.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="700" fill="#6BB5E8">STALE</text><rect x="536" y="114" width="282" height="19" rx="4" fill="#10191F" /><circle cx="548" cy="123.5" r="3.2" fill="#F4BE94" /><text x="559" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#F1F4F6">Shadow Unit</text><rect x="752" y="116" width="60" height="15" rx="7.5" fill="rgba(229,162,112,0.16)" /><text x="782" y="126.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="8.5" font-weight="700" fill="#F4BE94">AI-000</text>
+    
+
+    <!-- Outer Border -->
+    <rect x="0.5" y="0.5" width="849" height="155" rx="11.5" fill="none" stroke="#243540" stroke-width="1.2" />
+  </g>
+</svg>
