@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <strong>Head of Learning Experience and Operations, Cyber Pros AI</strong>
+</p>
+
+<p align="center">
   <a href="https://joieux.github.io/"><strong>Interactive Portfolio · joieux.github.io ↗</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/joyce-a-johnson"><strong>LinkedIn ↗</strong></a> &nbsp;·&nbsp;
   <a href="mailto:joyce@joyceanitajohnson.com"><strong>joyce@joyceanitajohnson.com</strong></a>
