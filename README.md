@@ -139,3 +139,5 @@ Reference implementations using synthetic data, designed to demonstrate end-to-e
     </tr>
   </tbody>
 </table>
+
+<p align="center"><a href="https://joieux.github.io/commit-cascade/?v=lost-1" title="The Eye of Bastet"><img src="./assets/bastet-glimpse.svg" alt="The Eye of Bastet — a secret passage" width="58" height="40" /></a></p>
