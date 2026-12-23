@@ -126,8 +126,8 @@ Reference implementations using synthetic data, designed to demonstrate end-to-e
   </thead>
   <tbody>
     <tr>
-      <td><strong>Interactive Portfolio</strong></td>
-      <td><a href="https://joieux.github.io/">joieux.github.io ↗</a></td>
+      <td><strong>Portfolio</strong></td>
+      <td><a href="https://joieux.github.io/">Request Access · joieux.github.io ↗</a></td>
     </tr>
     <tr>
       <td><strong>LinkedIn</strong></td>
@@ -136,10 +136,6 @@ Reference implementations using synthetic data, designed to demonstrate end-to-e
     <tr>
       <td><strong>Email</strong></td>
       <td><a href="mailto:joyce@joyceanitajohnson.com">joyce@joyceanitajohnson.com</a></td>
-    </tr>
-    <tr>
-      <td><strong>GitHub</strong></td>
-      <td><a href="https://github.com/Joieux">github.com/Joieux ↗</a></td>
     </tr>
   </tbody>
 </table>
