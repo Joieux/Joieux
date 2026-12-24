@@ -140,4 +140,4 @@ Reference implementations using synthetic data, designed to demonstrate end-to-e
   </tbody>
 </table>
 
-<p align="center"><a href="https://bastet-river-that-forgot.taugx4.chatgpt.site/" title="The Eye of Bastet"><img src="./assets/bastet-glimpse.svg" alt="The Eye of Bastet — a secret passage" width="58" height="40" /></a></p>
+<p align="center"><a href="https://bastet-river-that-forgot.taugx4.chatgpt.site/" title="The scarab"><img src="./assets/bastet-scarab.svg" alt="A scarab — a secret passage" width="58" height="40" /></a></p>
