@@ -140,4 +140,4 @@ Reference implementations using synthetic data, designed to demonstrate end-to-e
   </tbody>
 </table>
 
-<p align="center"><a href="https://bastet-river-that-forgot.taugx4.chatgpt.site/" title="Secret passage: an AI governance game in progress"><img src="./assets/bastet-scarab.svg" alt="A scarab: secret passage to an AI governance game" width="58" height="40" /></a></p>
+<p align="center"><img src="./assets/bastet-scarab.svg" alt="A scarab: AI governance game coming soon" title="AI governance game coming soon" width="58" height="40" /></p>
