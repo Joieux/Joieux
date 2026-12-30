@@ -21,7 +21,7 @@
 
 - **10+ years in regulated federal governance:** Sustained 95% data-quality compliance, reduced audit discrepancies by 30%, and cut post-launch issues by 20% across multi-site HHS clinical research (Guidehouse) and DoD oversight (Harris Corporation).
 - **2026 AI GRC Summit Lead:** Head of Learning Experience &amp; Operations at Cyber Pros AI; delivered the 2026 AI GRC Summit (1,083+ registrations, 500+ attendees) and translated NIST AI RMF, ISO/IEC 42001, AIUC-1, and EU AI Act into cohort governance standards.
-- **Hands-on AI governance builder:** Creator of GRaiC (12-framework control crosswalk + 1,617-entry MIT AI Risk Repository corpus), Control Compass (citation-grounded compliance), and the five open reference repositories below.
+- **Hands-on AI governance builder:** Creator of GRaiC <em>(12-framework control crosswalk + 1,617-entry MIT AI Risk Repository corpus; private, walkthrough on request)</em>, Control Compass <em>(citation-grounded compliance; private, walkthrough on request)</em>, and the five open reference repositories below.
 - **Security community &amp; oversight:** DEF CON Goon &amp; Volunteer, Black Hat Speaker Liaison, and former DarkOwl Intelligence Collection Data Analyst keeping high-volume datasets audit-ready.
 
 ---
@@ -96,7 +96,7 @@ Reference implementations using synthetic data, designed to demonstrate end-to-e
   <tbody>
     <tr>
       <td><strong>Verified Credentials (10)</strong></td>
-      <td><code>IAPP AIGP (In Progress)</code> · <code>CSA TAISE</code> · <code>OneTrust Privacy</code> · <code>GIAC GSEC</code> · <code>GIAC GCLD</code> · <code>GIAC GFACT</code> · <code>CompTIA Security+</code> · <code>ISC2 CC</code> · <code>XM Cyber</code> · <code>CSM</code></td>
+      <td><code>IAPP&nbsp;AIGP&nbsp;(In&nbsp;Progress)</code> · <code>CSA&nbsp;TAISE</code> · <code>OneTrust&nbsp;Privacy</code> · <code>GIAC&nbsp;GSEC</code> · <code>GIAC&nbsp;GCLD</code> · <code>GIAC&nbsp;GFACT</code> · <code>CompTIA&nbsp;Security+</code> · <code>ISC2&nbsp;CC</code> · <code>XM&nbsp;Cyber</code> · <code>CSM</code></td>
     </tr>
     <tr>
       <td><strong>Governance Tooling</strong></td>
@@ -127,7 +127,7 @@ Reference implementations using synthetic data, designed to demonstrate end-to-e
   <tbody>
     <tr>
       <td><strong>Portfolio</strong></td>
-      <td><a href="https://joieux.github.io/">Request Access · joieux.github.io ↗</a></td>
+      <td><a href="https://joieux.github.io/">Live Portfolio · joieux.github.io ↗</a></td>
     </tr>
     <tr>
       <td><strong>LinkedIn</strong></td>
@@ -140,4 +140,4 @@ Reference implementations using synthetic data, designed to demonstrate end-to-e
   </tbody>
 </table>
 
-<p align="center"><a href="https://bastet-river-that-forgot.taugx4.chatgpt.site/" title="The scarab"><img src="./assets/bastet-scarab.svg" alt="A scarab — a secret passage" width="58" height="40" /></a></p>
+<p align="center"><a href="https://bastet-river-that-forgot.taugx4.chatgpt.site/" title="Secret passage: an AI governance game in progress"><img src="./assets/bastet-scarab.svg" alt="A scarab: secret passage to an AI governance game" width="58" height="40" /></a></p>
