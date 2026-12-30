@@ -17,7 +17,7 @@
 
 ---
 
-### The short version
+### Executive Snapshot
 
 - **10+ years in regulated federal governance:** Sustained 95% data-quality compliance, reduced audit discrepancies by 30%, and cut post-launch issues by 20% across multi-site HHS clinical research (Guidehouse) and DoD oversight (Harris Corporation).
 - **2026 AI GRC Summit Lead:** Head of Learning Experience &amp; Operations at Cyber Pros AI; delivered the 2026 AI GRC Summit (1,083+ registrations, 500+ attendees) and translated NIST AI RMF, ISO/IEC 42001, AIUC-1, and EU AI Act into cohort governance standards.
